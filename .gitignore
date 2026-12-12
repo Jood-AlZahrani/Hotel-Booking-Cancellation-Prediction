@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Dataset
+hotel_bookings.csv
+
+# Saved models
+*.joblib
+*.pkl
+
+# Generated output folders
+Hotel_Cancellation_Project_Results_*/
+
+# ZIP archives
+*.zip
+
+# Operating system files
+.DS_Store
+Thumbs.db
