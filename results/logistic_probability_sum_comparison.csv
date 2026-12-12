@@ -1,0 +1,4 @@
+Model,Sum of predicted probabilities,Actual canceled test bookings,Difference (%),Brier score
+Logistic Regression used in Part D (class_weight=None),8518.208807064939,8586,-0.7895550073964697,0.11011659411930107
+Same settings with class_weight=balanced (comparison only),9858.645258165488,8586,14.822330050844258,0.11495723411591291
+Leakage-safe Logistic Regression (class_weight=None),8627.158418662006,8586,0.47936662778949035,0.13145127283027352

@@ -1,0 +1,3 @@
+Training hotel,Testing hotel,Training bookings,Testing bookings,Source cancellation rate,Target cancellation rate,Target profiles seen in source
+City Hotel,Resort Hotel,79330,40060,0.41726963317786464,0.27763354967548676,3
+Resort Hotel,City Hotel,40060,79330,0.27763354967548676,0.41726963317786464,3

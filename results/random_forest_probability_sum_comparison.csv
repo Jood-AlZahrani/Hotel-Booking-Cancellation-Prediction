@@ -1,0 +1,3 @@
+Model,Sum of predicted probabilities,Actual canceled test bookings,Brier score
+Best Random Forest (class_weight=balanced_subsample),10151.80584996345,8586,0.1167232044638363
+Same Random Forest with class_weight=None,8565.250394696573,8586,0.11504193537050898

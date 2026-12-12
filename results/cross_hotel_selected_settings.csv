@@ -1,0 +1,5 @@
+Training hotel,Testing hotel,Model,C,log1p,min_frequency,class_weight,Threshold,Selection metric,Source CV score,classifier__class_weight,classifier__max_depth,classifier__n_estimators
+City Hotel,Resort Hotel,Logistic Regression,0.1,on,none,None,0.43,AP,0.8687757582957761,,,
+City Hotel,Resort Hotel,Random Forest,,,,,0.5,F1,0.7727092081387185,balanced_subsample,20.0,100.0
+Resort Hotel,City Hotel,Logistic Regression,1.0,on,none,None,0.38,AP,0.7327295343446836,,,
+Resort Hotel,City Hotel,Random Forest,,,,,0.5,F1,0.6536015495674175,balanced_subsample,20.0,100.0
